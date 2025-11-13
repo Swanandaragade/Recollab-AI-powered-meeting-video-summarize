@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recollab - Video Processing</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <button id="newReportBtn">New Report +</button>
+            </div>
+            <nav class="history-nav">
+                <h3>History</h3>
+                <ul id="historyList">
+                    <!-- History items will be dynamically added here -->
+                    <li><a href="#">Previous Report 1 - 2024-05-30</a></li>
+                    <li><a href="#">Video Analysis - 2024-05-28</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="app-header">
+                <div class="logo">Recollab Video Insights</div>
+                <div class="user-options">
+                    <select id="modelSelector">
+                        <!-- Models will be populated by JS -->
+                    </select>
+                    <button id="downloadPdfBtn" class="action-button">Download PDF</button>
+                    <button id="shareBtn" class="action-button">Share</button>
+                </div>
+            </header>
+
+            <div class="processing-area">
+                <div class="output-section">
+                    <div class="output-tabs">
+                        <button class="tab-button active" data-tab="summary">Summary Report</button>
+                    </div>
+                    <div id="summaryContent" class="tab-content active">
+                        <textarea id="summaryText" readonly placeholder="Summary report will appear here..."></textarea>
+                    </div>
+                </div>
+                 <div class="status-bar">
+                    <p id="progressStatus">Ready. Upload a video to start.</p>
+                </div>
+                <div class="input-area">
+                    <textarea id="userInputPrompt" placeholder="Enter your custom prompt here, or leave blank for default..."></textarea>
+                    <div class="input-controls">
+                        <label for="videoUpload" class="upload-button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                            Upload Video
+                        </label>
+                        <input type="file" id="videoUpload" accept="video/mp4,video/*" style="display: none;">
+                        <button id="summarizeBtn" class="action-button">Generate Report</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
