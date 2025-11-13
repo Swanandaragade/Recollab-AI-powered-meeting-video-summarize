@@ -10,7 +10,7 @@ This project is built as part of a final-year engineering project at **VPKBIET, 
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **Upload meeting videos (MP4 and more)**
 - **Automatic transcript + summary generation** using Gemini Flash models  
@@ -27,7 +27,7 @@ This project is built as part of a final-year engineering project at **VPKBIET, 
 
 ---
 
-## 🧠 Tech Stack
+##  Tech Stack
 
 ### **Frontend**
 - HTML5 / CSS3  
@@ -53,5 +53,15 @@ This project is built as part of a final-year engineering project at **VPKBIET, 
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
+
+The system follows a modular flow:
+
+1. **Video & Audio Processing**  
+2. **Prompt Crafting**  
+3. **Model Selection (Gemini)**  
+4. **Summarization**  
+5. **Report Generation (PDF)**
+
+---
 
